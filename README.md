@@ -4,6 +4,11 @@ Practical, beginner-friendly notes for getting started with [Crawl4AI](https://c
 
 > Disclosure: I help publish guides at crawl4ai.org, linked above. This repository contains my own quickstart notes and is not the official Crawl4AI project.
 
+## Guides
+
+- [Quickstart: install and your first crawl](#install) — setup, first Markdown crawl, and troubleshooting (below in this README).
+- [Extract Structured Data with CSS Selectors (No LLM Needed)](css-selector-extraction.md) — schema-based JSON extraction from repeating page elements, with a runnable worked example.
+
 ## What Crawl4AI is useful for
 
 - Converting a noisy web page into Markdown that is easier to read, store, and feed to an LLM
