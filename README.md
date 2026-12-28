@@ -2,12 +2,13 @@
 
 Practical, beginner-friendly notes for getting started with [Crawl4AI](https://crawl4ai.org/), an open-source Python crawler that turns web pages into clean Markdown and structured data for AI workflows such as RAG, research assistants, and knowledge bases.
 
-> Disclosure: I help publish guides at crawl4ai.org, linked above. This repository contains my own quickstart notes and is not the official Crawl4AI project.
+> Disclosure: crawl4ai.org is my website, linked above. This repository contains my own quickstart notes.
 
 ## Guides
 
 - [Quickstart: install and your first crawl](#install) — setup, first Markdown crawl, and troubleshooting (below in this README).
 - [Extract Structured Data with CSS Selectors (No LLM Needed)](css-selector-extraction.md) — schema-based JSON extraction from repeating page elements, with a runnable worked example.
+- [Crawl4AI Cache Modes: When to Reuse, Bypass, or Disable the Cache](cache-modes.md) — choosing ENABLED, BYPASS, DISABLED, READ_ONLY and WRITE_ONLY, with a stale-result check you can run.
 
 ## What Crawl4AI is useful for
 
